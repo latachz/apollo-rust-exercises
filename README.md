@@ -128,11 +128,26 @@ You'll implement the same logic in clean, modern Rust.
 
 ## License
 
-MIT - Same spirit as the original public domain AGC code.
+This project is licensed under the **MIT License** - see [LICENSE](LICENSE) for details.
+
+### Original AGC Code Status
+
+The original Apollo 11 AGC source code is in the **public domain** as a work of the
+United States Government (17 U.S.C. §105). The algorithms implemented in this project
+are inspired by that historic code.
 
 ## Acknowledgments
 
-- **NASA** and **MIT Instrumentation Laboratory** for the original AGC code
-- **Chris Garry** for digitizing the Apollo 11 source
-- **Margaret Hamilton** and the AGC software team
-- The Rustlings project for the exercise format inspiration
+### Original AGC Development
+- **NASA** (National Aeronautics and Space Administration)
+- **MIT Instrumentation Laboratory** (now Draper Laboratory)
+- **Margaret Hamilton** - Director of Software Engineering
+
+### Digitization and Preservation
+- **[Chris Garry](https://github.com/chrislgarry/Apollo-11)** - Apollo-11 repository maintainer
+- **Paul Fjeld** - Digitization from original hardcopy
+- **Deborah Douglas** - MIT Museum
+- **Ronald Burkey** - Virtual AGC project
+
+### Inspiration
+- **[Rustlings](https://github.com/rust-lang/rustlings)** - Exercise format inspiration
