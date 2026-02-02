@@ -1,0 +1,21 @@
+[package]
+name = "apollo-rust-exercises"
+version = "0.1.0"
+edition = "2021"
+description = "Learn Rust by implementing Apollo 11 guidance computer algorithms"
+license = "MIT"
+repository = "https://github.com/chrislgarry/Apollo-11"
+keywords = ["rust", "learning", "apollo", "space", "algorithms"]
+
+[features]
+default = []
+solutions = []
+
+[dependencies]
+
+[dev-dependencies]
+approx = "0.5"
+
+[[test]]
+name = "exercises"
+path = "tests/exercises.rs"
