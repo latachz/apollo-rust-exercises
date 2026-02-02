@@ -132,9 +132,12 @@ This project is licensed under the **MIT License** - see [LICENSE](LICENSE) for 
 
 ### Original AGC Code Status
 
-The original Apollo 11 AGC source code is in the **public domain** as a work of the
-United States Government (17 U.S.C. §105). The algorithms implemented in this project
-are inspired by that historic code.
+The original Apollo 11 AGC source code is explicitly marked as **public domain** in its
+source file headers (`"Copyright: Public domain."`). The algorithms in this project are
+inspired by that historic code.
+
+**Important:** This project is NOT affiliated with, endorsed by, or connected to NASA,
+MIT, or the Draper Laboratory. This is an independent educational project.
 
 ## Acknowledgments
 
@@ -142,12 +145,19 @@ are inspired by that historic code.
 - **NASA** (National Aeronautics and Space Administration)
 - **MIT Instrumentation Laboratory** (now Draper Laboratory)
 - **Margaret Hamilton** - Director of Software Engineering
+- Developed under NASA Contract NAS 9-4065
 
 ### Digitization and Preservation
-- **[Chris Garry](https://github.com/chrislgarry/Apollo-11)** - Apollo-11 repository maintainer
-- **Paul Fjeld** - Digitization from original hardcopy
+- **[Chris Garry](https://github.com/chrislgarry/Apollo-11)** - Apollo-11 GitHub repository
+- **[Ron Burkey](https://www.ibiblio.org/apollo/)** - Virtual AGC Project
+- **Paul Fjeld** - Digitization from original hardcopy at MIT Museum
 - **Deborah Douglas** - MIT Museum
-- **Ronald Burkey** - Virtual AGC project
 
 ### Inspiration
 - **[Rustlings](https://github.com/rust-lang/rustlings)** - Exercise format inspiration
+
+## Sources
+
+- Original AGC Source: https://github.com/chrislgarry/Apollo-11
+- Virtual AGC Project: https://www.ibiblio.org/apollo/
+- NASA History: https://www.nasa.gov/mission_pages/apollo/missions/apollo11.html

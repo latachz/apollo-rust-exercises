@@ -20,34 +20,41 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
----
+================================================================================
+NOTICE REGARDING ORIGINAL APOLLO 11 AGC SOURCE CODE
+================================================================================
 
-## Attribution
+This project contains educational exercises inspired by algorithms from the
+Apollo 11 Guidance Computer (AGC). The original AGC source code is explicitly
+marked as PUBLIC DOMAIN in its source file headers:
 
-This project is inspired by and references the Apollo 11 Guidance Computer (AGC)
-source code, which is in the **public domain**.
+    "Copyright: Public domain."
+    — From Luminary099 and Comanche055 source files
 
-### Original AGC Source Code
+The original AGC source code was:
+- Developed by MIT Instrumentation Laboratory under NASA Contract NAS 9-4065
+- Prepared under DSR Project 55-23870
+- Sponsored by the Manned Spacecraft Center of NASA
 
-The original Apollo 11 AGC source code was developed by:
-- **NASA** (National Aeronautics and Space Administration)
-- **MIT Instrumentation Laboratory** (now Draper Laboratory)
-- Under contract NAS 9-4065
+The public domain source code was digitized and made available through:
+- Virtual AGC Project (https://www.ibiblio.org/apollo/) — Ron Burkey
+- GitHub (https://github.com/chrislgarry/Apollo-11) — Chris Garry
+- Digitization by Paul Fjeld, arranged by Deborah Douglas of the MIT Museum
 
-The source code was digitized and made available by:
-- **Chris Garry** - Repository maintainer (https://github.com/chrislgarry/Apollo-11)
-- **Paul Fjeld** - Digitization
-- **Deborah Douglas** - MIT Museum, arrangement
-- **Ronald Burkey** - yaYUL assembler and Virtual AGC project
+IMPORTANT DISTINCTIONS:
+1. The ORIGINAL Apollo 11 AGC flight software is PUBLIC DOMAIN
+2. This project's Rust code is a NEW IMPLEMENTATION licensed under MIT
+3. We do NOT include any code from the Virtual AGC Project (which is GPL)
+4. This project is NOT affiliated with, endorsed by, or connected to NASA, MIT,
+   or the Draper Laboratory
 
-The original AGC software is a work of the United States Government and is not
-subject to copyright protection in the United States (17 U.S.C. §105).
+================================================================================
+HISTORICAL ACKNOWLEDGMENT
+================================================================================
 
-### Historical Acknowledgment
+The Apollo Guidance Computer software was developed under the direction of
+Margaret Hamilton at MIT's Instrumentation Laboratory. This software guided
+Apollo 11 to the first crewed Moon landing on July 20, 1969.
 
-The Apollo Guidance Computer software was developed under the direction of:
-- **Margaret Hamilton** - Director of Software Engineering
-- **MIT Instrumentation Laboratory**
-
-This software guided the Apollo 11 mission to the first crewed Moon landing
-on July 20, 1969.
+We honor the engineers, programmers, and astronauts who made this historic
+achievement possible.
